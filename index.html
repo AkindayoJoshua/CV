@@ -1,65 +1,475 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf 8">
-        <title>Joshua"s Personal Site</title>
-        </head>
-        <body>
-                <table cellspacing="20">
-                        <tr>
-                                <td><img src="IMG_20200105_115116_180.jpg" alt="Joshua's profile photo"width="500" height="600"></td>
-                                <td><img src="RedHood-2016.jpg" alt="RedHood"></td>
-                                <td><h1>Akindayo Joshua</h1>
-                                        <p><em>Student of <strong><a href="http://crawforduniversity.edu.ng">Crawford University</a></strong>.</em></p>
-                                        <p>I am a gamer and leaning web development.</p>
-                                </td>
-                        </tr>
-                        </table>
-<hr>
-<h3>Education</h3>
-<ul>
-     <li>Primary School: Green Pastures Private School</li>
-     <li>Secondary School: Prestige Model School</li>
-     <li>Higher Institution: Crawford University</li>   
-</ul>
-<hr>
-<h3>Work Exprience</h3>
-<table cellspacing="10">
-        <thead>
-                <tr>
-                        <th>Dates</th>
-                        <th>Work</th>
-                </tr>
-        </thead>
-        <tbody>
-        <tr>
-        <td>2016-2017</td>
-        <td>Computer Operator at Bredjnet internatoinal</td>
-        </tr>
-        <tr>
-        <td>2019</td>
-        <td>Worked at Bells University</td>
-        </tr>
-        </tbody>
-</table>
-<hr>
-<h3>Skills</h3>
-                        <table cellspacing="10">
-                                <tr>
-                                <td>Web Developer</td>
-                                <td>⭐⭐⭐</td>
-                                </tr>
-                                <tr>
-                                        <td>Content Creation</td>
-                                        <td>⭐⭐⭐⭐</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Video Editing</td>
-                                                <td>⭐⭐⭐⭐</td>
-                                                </tr>
-                </table>
-<hr>
-<a href="hobbies.html">My Hobbies</a>
-<a href="Contact Me.html">Conact Me</a>
-        </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akindayo Joshua - IT & Education Technology Specialist</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header .title {
+            font-size: 1.3em;
+            opacity: 0.95;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .contact-info {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            font-size: 0.95em;
+        }
+
+        .contact-info a {
+            color: white;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .contact-info a:hover {
+            opacity: 0.7;
+        }
+
+        .download-section {
+            background: #f8f9fa;
+            padding: 30px 40px;
+            text-align: center;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 18px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+            border: none;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(102, 126, 234, 0.6);
+        }
+
+        .download-btn::before {
+            content: "⬇ ";
+            font-size: 1.2em;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .section p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .experience-item {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .experience-item h3 {
+            color: #333;
+            font-size: 1.3em;
+            margin-bottom: 5px;
+        }
+
+        .experience-item .company {
+            color: #764ba2;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .experience-item .date {
+            color: #6c757d;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 3px solid #667eea;
+        }
+
+        .education-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .education-item h3 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .education-item .school {
+            color: #764ba2;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .header .title {
+                font-size: 1.1em;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .download-btn {
+                padding: 15px 40px;
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AKINDAYO JOSHUA</h1>
+            <div class="title">IT & Education Technology Specialist</div>
+            <div class="contact-info">
+                <span>📍 Calgary, AB T3R1S5</span>
+                <span>📞 +1 (443) 600-5671</span>
+                <span>✉ <a href="mailto:akindayodemisola@gmail.com">akindayodemisola@gmail.com</a></span>
+                <span>🌐 <a href="https://akindayojoshua.github.io/profile/#" target="_blank">Portfolio</a></span>
+            </div>
+        </div>
+
+        <div class="download-section">
+            <button class="download-btn" onclick="downloadCV()">DOWNLOAD CV</button>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2>Professional Summary</h2>
+                <p>Dedicated professional with expertise in teaching, computer engineering, and network operations. Skilled in managing computer systems, troubleshooting, and ensuring reliable network performance. Strong communicator with the ability to simplify complex concepts and support both technical teams and learners.</p>
+            </div>
+
+            <div class="section">
+                <h2>Work Experience</h2>
+                
+                <div class="experience-item">
+                    <h3>Teacher</h3>
+                    <div class="company">UNITES INTEGRATED (CISCO) – LAGOS, NIGERIA</div>
+                    <div class="date">April 2025 - Current</div>
+                    <p>Developed strong relationships with students, parents, and colleagues by maintaining open lines of communication and fostering a supportive learning environment. Enhanced classroom engagement through interactive teaching methods and managed classroom behavior effectively.</p>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Computer Engineer/Network Operator</h3>
+                    <div class="company">PREPPUS TECHNOLOGIES (GRACE SCHOOL) – LAGOS, NIGERIA</div>
+                    <div class="date">October 2022 - October 2024</div>
+                    <p>Conducted regular software updates and patches across all systems, improving performance by 30%. Helped users resolve technical problems with basic troubleshooting, access investigations, and equipment configuration.</p>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Computer Operator</h3>
+                    <div class="company">BREDJNET INTERNATIONAL – OGUN, NIGERIA</div>
+                    <div class="date">September 2016 - January 2017</div>
+                    <p>Boosted productivity by providing technical support to users, resolving issues in a timely manner. Streamlined operations with routine maintenance tasks and maintained a high level of accuracy in data entry tasks.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Education</h2>
+                
+                <div class="education-item">
+                    <h3>Bachelor of Science in Computer Science</h3>
+                    <div class="school">CRAWFORD UNIVERSITY - OGUN, NIGERIA</div>
+                    <div class="date">Graduated: October 2022 | Grade: 2.56</div>
+                </div>
+
+                <div class="education-item">
+                    <h3>High School Diploma</h3>
+                    <div class="school">PRESTIGE MODEL SCHOOL - OGUN, NIGERIA</div>
+                    <div class="date">Graduated: July 2017</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">Student Engagement</div>
+                    <div class="skill-item">System Monitoring</div>
+                    <div class="skill-item">Problem-Solving</div>
+                    <div class="skill-item">Network Troubleshooting</div>
+                    <div class="skill-item">PC Assembly & Maintenance</div>
+                    <div class="skill-item">HTML, CSS, JavaScript</div>
+                    <div class="skill-item">Python Programming</div>
+                    <div class="skill-item">Hardware Troubleshooting</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script>
+        function downloadCV() {
+            const { jsPDF } = window.jspdf;
+            const doc = new jsPDF();
+            
+            let y = 15;
+            const margin = 15;
+            const pageWidth = doc.internal.pageSize.width;
+            const contentWidth = pageWidth - 2 * margin;
+            
+            // Add accent color (RGB for purple)
+            const accentColor = [102, 126, 234];
+            
+            // Header background
+            doc.setFillColor(accentColor[0], accentColor[1], accentColor[2]);
+            doc.rect(0, 0, pageWidth, 45, 'F');
+            
+            // Name in white
+            doc.setTextColor(255, 255, 255);
+            doc.setFontSize(26);
+            doc.setFont(undefined, 'bold');
+            doc.text('AKINDAYO JOSHUA', pageWidth / 2, 18, { align: 'center' });
+            
+            // Title
+            doc.setFontSize(13);
+            doc.setFont(undefined, 'normal');
+            doc.text('IT & Education Technology Specialist', pageWidth / 2, 27, { align: 'center' });
+            
+            // Contact Info
+            doc.setFontSize(9);
+            doc.text('Calgary, AB T3R1S5  •  +1 (443) 600-5671  •  akindayodemisola@gmail.com', pageWidth / 2, 35, { align: 'center' });
+            doc.text('https://akindayojoshua.github.io/profile/#', pageWidth / 2, 40, { align: 'center' });
+            
+            // Reset text color to black
+            doc.setTextColor(0, 0, 0);
+            y = 52;
+            
+            // Helper function for section headers
+            function addSectionHeader(title, yPos) {
+                doc.setFillColor(240, 240, 245);
+                doc.rect(margin, yPos - 4, contentWidth, 8, 'F');
+                doc.setTextColor(accentColor[0], accentColor[1], accentColor[2]);
+                doc.setFontSize(12);
+                doc.setFont(undefined, 'bold');
+                doc.text(title, margin + 2, yPos + 1);
+                doc.setTextColor(0, 0, 0);
+                return yPos + 8;
+            }
+            
+            // Professional Summary
+            y = addSectionHeader('PROFESSIONAL SUMMARY', y);
+            doc.setFontSize(9.5);
+            doc.setFont(undefined, 'normal');
+            const summary = doc.splitTextToSize('Dedicated professional with expertise in teaching, computer engineering, and network operations. Skilled in managing computer systems, troubleshooting, and ensuring reliable network performance. Strong communicator with the ability to simplify complex concepts and support both technical teams and learners.', contentWidth - 4);
+            doc.text(summary, margin + 2, y);
+            y += summary.length * 4.5 + 5;
+            
+            // Work Experience
+            y = addSectionHeader('WORK EXPERIENCE', y);
+            
+            // Job 1
+            doc.setFontSize(10.5);
+            doc.setFont(undefined, 'bold');
+            doc.text('Teacher', margin + 2, y);
+            doc.setFont(undefined, 'normal');
+            doc.setFontSize(9);
+            doc.setTextColor(100, 100, 100);
+            doc.text('Apr 2025 - Present', pageWidth - margin - 2, y, { align: 'right' });
+            doc.setTextColor(0, 0, 0);
+            y += 4;
+            doc.setFont(undefined, 'italic');
+            doc.text('UNITES INTEGRATED (CISCO) - Lagos, Nigeria', margin + 2, y);
+            y += 4.5;
+            doc.setFont(undefined, 'normal');
+            doc.setFontSize(9);
+            let bullet1 = doc.splitTextToSize('• Enhanced classroom engagement through interactive teaching methods, group projects and hands-on activities', contentWidth - 6);
+            doc.text(bullet1, margin + 2, y);
+            y += bullet1.length * 4 + 0.5;
+            let bullet2 = doc.splitTextToSize('• Developed strong relationships with students, parents, and colleagues through open communication', contentWidth - 6);
+            doc.text(bullet2, margin + 2, y);
+            y += bullet2.length * 4 + 4;
+            
+            // Job 2
+            doc.setFontSize(10.5);
+            doc.setFont(undefined, 'bold');
+            doc.text('Computer Engineer/Network Operator', margin + 2, y);
+            doc.setFont(undefined, 'normal');
+            doc.setFontSize(9);
+            doc.setTextColor(100, 100, 100);
+            doc.text('Oct 2022 - Oct 2024', pageWidth - margin - 2, y, { align: 'right' });
+            doc.setTextColor(0, 0, 0);
+            y += 4;
+            doc.setFont(undefined, 'italic');
+            doc.text('PREPPUS TECHNOLOGIES (GRACE SCHOOL) - Lagos, Nigeria', margin + 2, y);
+            y += 4.5;
+            doc.setFont(undefined, 'normal');
+            doc.text('• Conducted software updates and patches across all systems, improving performance by 30%', margin + 2, y);
+            y += 4;
+            doc.text('• Provided technical support with troubleshooting, access investigations and equipment configuration', margin + 2, y);
+            y += 4;
+            doc.text('• Identified potential code defects using static and dynamic analysis tools', margin + 2, y);
+            y += 7;
+            
+            // Job 3
+            doc.setFontSize(10.5);
+            doc.setFont(undefined, 'bold');
+            doc.text('Computer Operator', margin + 2, y);
+            doc.setFont(undefined, 'normal');
+            doc.setFontSize(9);
+            doc.setTextColor(100, 100, 100);
+            doc.text('Sep 2016 - Jan 2017', pageWidth - margin - 2, y, { align: 'right' });
+            doc.setTextColor(0, 0, 0);
+            y += 4;
+            doc.setFont(undefined, 'italic');
+            doc.text('BREDJNET INTERNATIONAL - Ogun, Nigeria', margin + 2, y);
+            y += 4.5;
+            doc.setFont(undefined, 'normal');
+            doc.text('• Provided technical support to users, resolving issues in a timely manner', margin + 2, y);
+            y += 4;
+            doc.text('• Streamlined operations with routine maintenance tasks and system updates', margin + 2, y);
+            y += 7;
+            
+            // Education
+            y = addSectionHeader('EDUCATION', y);
+            doc.setFontSize(10.5);
+            doc.setFont(undefined, 'bold');
+            doc.text('Bachelor of Science in Computer Science', margin + 2, y);
+            doc.setFont(undefined, 'normal');
+            doc.setFontSize(9);
+            doc.setTextColor(100, 100, 100);
+            doc.text('Oct 2022', pageWidth - margin - 2, y, { align: 'right' });
+            doc.setTextColor(0, 0, 0);
+            y += 4;
+            doc.setFont(undefined, 'italic');
+            doc.text('Crawford University - Ogun, Nigeria  •  Grade: 2.56', margin + 2, y);
+            y += 7;
+            
+            // Skills and Languages in two columns
+            const col1X = margin + 2;
+            const col2X = pageWidth / 2 + 8;
+            const skillsY = y;
+            
+            // Skills (Left Column)
+            doc.setFillColor(240, 240, 245);
+            doc.rect(margin, y - 4, (contentWidth / 2) - 3, 8, 'F');
+            doc.setTextColor(accentColor[0], accentColor[1], accentColor[2]);
+            doc.setFontSize(12);
+            doc.setFont(undefined, 'bold');
+            doc.text('SKILLS', col1X, y + 1);
+            doc.setTextColor(0, 0, 0);
+            y += 8;
+            doc.setFontSize(9);
+            doc.setFont(undefined, 'normal');
+            doc.text('• Student Engagement', col1X, y);
+            y += 4;
+            doc.text('• System Monitoring', col1X, y);
+            y += 4;
+            doc.text('• Problem-Solving', col1X, y);
+            y += 4;
+            doc.text('• Network Troubleshooting', col1X, y);
+            y += 4;
+            doc.text('• PC Assembly & Maintenance', col1X, y);
+            y += 4;
+            doc.text('• HTML, CSS, JavaScript, Python', col1X, y);
+            
+            // Languages (Right Column)
+            y = skillsY;
+            doc.setFillColor(240, 240, 245);
+            doc.rect(col2X - 2, y - 4, (contentWidth / 2) - 3, 8, 'F');
+            doc.setTextColor(accentColor[0], accentColor[1], accentColor[2]);
+            doc.setFontSize(12);
+            doc.setFont(undefined, 'bold');
+            doc.text('LANGUAGES', col2X, y + 1);
+            doc.setTextColor(0, 0, 0);
+            y += 8;
+            doc.setFontSize(9);
+            doc.setFont(undefined, 'normal');
+            doc.text('• English - Full Professional', col2X, y);
+            
+            // Save PDF
+            doc.save('Akindayo_Joshua_CV.pdf');
+        }
+    </script>
+</body>
 </html>
